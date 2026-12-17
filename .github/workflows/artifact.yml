@@ -30,6 +30,6 @@ jobs:
         name: hello-artifact
 
     - name: Display content of the text file
-      run: Display content of the text file
+      run: cat hello.txt
             
   
