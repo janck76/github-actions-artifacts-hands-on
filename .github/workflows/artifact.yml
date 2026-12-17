@@ -28,8 +28,9 @@ jobs:
       uses: actions/download-artifact@v5
       with:
         name: hello-artifact
+        path: ./artifacts
 
     - name: Display content of the text file
-      run: cat hello.txt
+      run: cat ./artifactshello.txt
             
   
